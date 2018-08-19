@@ -3,7 +3,10 @@ Public People makes news more effective at supporting accountability and democra
 Vision
 ------
 
-We strive to enable *any member of the public with internet access, who would like to find out more about the people running the country* to **easily find a variety of perspectives and information about those individuals over the course of time**.
+We strive to enable **any member of the public with internet access, who would like to find out more about the people running the country** to **easily find a variety of perspectives and information about those individuals over the course of time**.
+
+Mission
+-------
 
 Public People is based on the idea that news has an important role to play in supporting democracy, but that it doesn't currently play that role as well as it could. **Its primary goal is to make news more effective at supporting accountability and democracy.**
 
