@@ -62,3 +62,13 @@ Approach
   - if we truly provide value, we can get away with something that is slower or uglier than what we might strive for if we were trying to compete with something that is primarily intended for leisure or entertainment, like instagram
 - We are focusing on supporting Journalists right now, while we'd like the tool to be accessible to everyone
 - We are very careful about what new features we add - it's much better to get a basic site working and understand users' needs based on that, than to get distracted with other exciting ideas before we have anyone to test them on.
+
+Resources
+---------
+
+This was based on the following resources:
+
+- [Best Practices for Maintainers](https://opensource.guide/best-practices/) Open Source Guides
+- [Leadership and Governance](https://opensource.guide/leadership-and-governance/) Open Source Guides
+- [An Open Source Etiquette Guidebook](https://css-tricks.com/open-source-etiquette-guidebook/) CSS-Tricks
+- Video [How Open Source Projects Survive Poisonous People (And You Can Too)](https://www.youtube.com/watch?v=Q52kFL8zVoM) Google Tech Talks
