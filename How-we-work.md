@@ -2,7 +2,7 @@ We primarily rely on politeness, mutual respect, and open communication.
 
 We have extremely limited time, and we're trying something simple but important. We'd love to use your thoughts, skills and time, but we have to be really focused on getting the simple thing going.
 
-All the data and code we use is public and open. If you'd like to do something that doesn't fit under the current scope of this project, you're strongly encouraged to use our data or even fork the software and try your different take on what we're doing. We can only benefit from diverse thought and approaches. At the same time, we are going to be [conservative in tech choices and pragmatic in implementation](#approach).
+All the data and code we use is public and open. If you'd like to do something that doesn't fit under the current scope of this project, you're strongly encouraged to [use our data or even fork the software](Project-Resources) and try your different take on what we're doing. We can only benefit from diverse thought and approaches. At the same time, we are going to be [conservative in tech choices and pragmatic in implementation](#approach).
 
 Governance
 ----------
@@ -13,7 +13,7 @@ JD Bothma is the project lead.
 
 Your input is valued, and we encourage you to [get in touch](#communication).
 
-If you'd like to take this in a different direction, we encourage you to fork any code and use any of the data we use, which is all open.
+If you'd like to take this in a different direction, we encourage you to [fork any code and use any of the data we use](Project-Resources), which is all open.
 
 Methodology
 -----------
