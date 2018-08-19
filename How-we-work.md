@@ -22,9 +22,9 @@ We use the [Scrum methodology](https://www.scrumalliance.org/learn-about-scrum/t
 
 We use this [Trello board as our Sprint Board](https://trello.com/b/9TVRB4gb/public-people)
 
-The Product Owner is JD Bothma
+**The Product Owner is JD Bothma**
 
-We will hold Retrospectives once a month. While we do not make sprint commitments, we will review what was attempted and achieved since the previous retrospective.
+**We hold Retrospectives once a month.** While we do not make sprint commitments, we will review what was attempted and achieved since the previous retrospective.
 
 Communication
 -------------
