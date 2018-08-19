@@ -11,7 +11,7 @@ This is because we work on Public People in our spare time and only expect peopl
 New contributors are not fully empowered Development Team members
 -----------------------------------------------------------------
 
-- Scrum recognises no titles for Development Team members, yet new contributors can not be free to do things the way they want and expect us to just merge thei code. This project can't accommodate your flair or preferences. You're not responsible for the successful delivery of increments, the Development Team is.
+- Scrum recognises no titles for Development Team members, yet new contributors can not be free to do things the way they want and expect us to just merge their code. This project can't accommodate your flair or preferences. You're not responsible for the successful delivery of increments, the Development Team is.
 - Your perspective and experience is valued and welcome. Please provide it as suggestions rather than commands.
   - e.g. "I think it would be good to do X like this because..." or "I would suggest we do Y because..."
   - Not like "You just can't do X" or "You should do Y as an immediate priority". You're joining someone's project. You can make suggestions or fork it and make commands on your own project.
