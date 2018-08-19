@@ -8,6 +8,8 @@ This is because we work on Public People in our spare time and only expect peopl
 - We deliver the smallest pieces of additional value we can as early as possible, rather than bundling a lot of functionality and delaying delivery
 - If we are assigned to a task but are unable to get it done and shipped, we announce that to other contributors in Slack, pinging the Product Owner, and make a comment to that effect in the Story Card.
 
+***How can we get the benefits planning, have stability, and respond to needs of users and contributors?***
+
 New contributors are not fully empowered Development Team members
 -----------------------------------------------------------------
 
