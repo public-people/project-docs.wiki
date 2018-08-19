@@ -1,3 +1,5 @@
+Also see our [general methodology](How-we-work#methodology) for details including PO and Scrum Board
+
 We don't have a regular delivery schedule
 -----------------------------------------
 
