@@ -4,6 +4,17 @@ We have extremely limited time, and we're trying something simple but important.
 
 All the data and code we use is public and open. If you'd like to do something that doesn't fit under the current scope of this project, you're strongly encouraged to use our data or even fork the software and try your different take on what we're doing. We can only benefit from diverse thought and approaches. At the same time, we are going to be [conservative in tech choices and pragmatic in implementation](#approach).
 
+Governance
+----------
+
+This project is managed under the [benevolent dictator model](http://oss-watch.ac.uk/resources/benevolentdictatorgovernancemodel)
+
+JD Bothma is the project lead.
+
+Your input is valued, and we encourage you to [get in touch](#communication).
+
+If you'd like to take this in a different direction, we encourage you to fork any code and use any of the data we use, which is all open.
+
 Methodology
 -----------
 
@@ -29,6 +40,8 @@ We primarily use the #public-people channel which is accessible via both the [ZA
 Direct messages in slack will be directed to #public-people unless you indicate that you'd like to have a private discussion.
 
 Decisions made privately must be documented in #tech-for-good unless it relates to something personal and private.
+
+To get in touch before you join us on Slack, please email public.people.project@gmail.com.
 
 Some tips:
 
