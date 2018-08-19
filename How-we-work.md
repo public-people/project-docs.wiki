@@ -1,7 +1,7 @@
 How we work
 ===========
 
-Key principles of how we work
+We primarily rely on politeness, mutual respect, and open communication.
 
 Methodology
 -----------
@@ -15,3 +15,5 @@ We use the [Scrum methodology](https://www.scrumalliance.org/learn-about-scrum/t
   - If we are assigned to a task but are unable to get it done and shipped, we announce that to other contributors in Slack, pinging the Product Owner, and make a comment to that effect in the Story Card.
 
 We use this [Trello board as our Sprint Board](https://trello.com/b/9TVRB4gb/public-people)
+
+The Product Owner is JD Bothma
