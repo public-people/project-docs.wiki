@@ -61,3 +61,4 @@ Approach
   - if we truly provide value, we can get away with something that is slower or uglier than what we might strive for if we were trying to compete with something that is primarily intended for leisure or entertainment, like instagram
 - We are focusing on supporting Journalists right now, while we'd like the tool to be accessible to everyone
 - We are very careful about what new features we add - it's much better to get a basic site working and understand users' needs based on that, than to get distracted with other exciting ideas before we have anyone to test them on.
+- This is a civic tech project with a serious goal. It is not an opportunity to try new tech. We're happy if you learn something while working on this, but be careful not to let a desire to try specific tech distract from the project's goal.
