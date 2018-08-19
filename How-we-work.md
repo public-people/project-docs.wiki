@@ -17,3 +17,14 @@ We use the [Scrum methodology](https://www.scrumalliance.org/learn-about-scrum/t
 We use this [Trello board as our Sprint Board](https://trello.com/b/9TVRB4gb/public-people)
 
 The Product Owner is JD Bothma
+
+Communication
+-------------
+
+Communication in this project are public and world-viewable by default.
+
+We primarily use the #public-people channel which is accessible via both the [ZATech](https://zatech.github.io/) and [Code4Africa](https://docs.google.com/forms/d/e/1FAIpQLScBPmaH71EuV3HTw-4KSB6x-Xs-6Euf3baSfsMt1wi8n9adkA/viewform) Slack workspaces.
+
+Direct messages in slack will be directed to #public-people unless you indicate that you'd like to have a private discussion.
+
+Decisions made privately will be documented in #tech-for-good unless it relates to something personal and private.
