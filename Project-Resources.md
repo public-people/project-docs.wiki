@@ -14,3 +14,5 @@ Our corrections/additions to the data is available in our API:
 
 - [REST](http://publicpeople.org.za/api/)
 - [GraphQL](http://publicpeople.org.za/graphql/)
+
+Our news data is [scraped](https://github.com/public-people/scrape-news) from the publishers' websites and indexed using the [Aleph investigative dashboard](https://github.com/alephdata/aleph)
