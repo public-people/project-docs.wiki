@@ -1,6 +1,3 @@
-How we work
-===========
-
 We primarily rely on politeness, mutual respect, and open communication.
 
 Methodology
