@@ -13,6 +13,12 @@ We use the [Scrum methodology](https://www.scrumalliance.org/learn-about-scrum/t
 - We don't have a regular delivery schedule because we do this in our spare time and only expect people to deliver when they have time and energy. We address this deviation from normal Scrum with the following principles:
   - We deliver the smallest pieces of additional value we can as early as possible, rather than bundling a lot of functionality and delaying delivery
   - If we are assigned to a task but are unable to get it done and shipped, we announce that to other contributors in Slack, pinging the Product Owner, and make a comment to that effect in the Story Card.
+- New Contributors are not fully empowered Delivery Team members.
+  - Contributors are advised to ask to be allocated to the next appropriate backlog item, and not just start working on something, to avoid duplication
+  - Contributors are advised to make brief design (technical or aesthetic) / implementation proposals in Slack and not just run off and implement something. This is to:
+    - avoid over-complicating things when simpler solutions are more appropriate at the moment
+    - avoid bringing in other tech which isn't appropriate at the moment
+  - We recognise that people are most creative and effective when empowered and given freedom. We ask that contributors recognise that they are joining an existing project, which can't be swayed by the whims of passersby. We would like to develop a way to empower people who share the vision and approach of this project after some successful contributions.
 
 We use this [Trello board as our Sprint Board](https://trello.com/b/9TVRB4gb/public-people)
 
