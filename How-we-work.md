@@ -20,7 +20,7 @@ Methodology
 
 We ascribe to the [Agile Manifesto](http://agilemanifesto.org/) and the [Agile Principles](http://agilemanifesto.org/principles.html)
 
-We use the [Scrum methodology](https://www.scrumalliance.org/learn-about-scrum/the-scrum-guide) with [some amendments](How-we-use-scrum). Shortly, what this means is the Product Owner adds and prioritises items in the backlog. While this is open source and anyone can work on anything, things are most-likely going to get attention and get merged if the backlog is respected. But it's advised to familiarise yourself with Scrum and how we use it.
+We use the [Scrum methodology](https://www.scrumalliance.org/learn-about-scrum/the-scrum-guide) with [some amendments](How-we-use-scrum). Shortly, what this means is the Product Owner adds items to, and prioritises items in, the backlog. While this is open source and anyone can work on anything, things are most-likely to get attention and get merged if the backlog is respected. But it's advised to familiarise yourself with Scrum and how we use it.
 
 We use this [Trello board as our Sprint Board](https://trello.com/b/9TVRB4gb/public-people)
 
