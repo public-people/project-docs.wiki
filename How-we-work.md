@@ -28,7 +28,7 @@ Decisions made privately must be documented in #tech-for-good unless it relates 
 
 Some tips:
 
-- Don’t try to win arguments based on your supposed superior skill or experience
+- Don’t try to win arguments based on your superior skill or experience
   - Saying “trust me, I know this” or “a developer in this field would understand”, or “You don’t understand” attacks the other person’s ability, without actually contributing an argument with merit. Thereby you won’t convince them of anything.
   - If you believe the other person doesn’t understand your argument, ask them. E.g. “I just want to make sure we’re on the same page - you understand that I’m talking about the number of times we’d have to do X if we take this approach? I believe this is going to result in an experience like Y when the user does Z. Do you agree?”
   - The onus is on you to ensure someone understands you. If you suspect they don’t understand, it’s wise to ask them questions to see what they do and don’t understand before throwing unguided assertions at them that might not relate to their mental model of the problem.
