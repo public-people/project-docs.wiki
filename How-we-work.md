@@ -38,9 +38,9 @@ We primarily use the #public-people channel which is accessible via both the [ZA
 
 Direct messages in slack will be directed to #public-people unless you indicate that you'd like to have a private discussion.
 
-Decisions made privately will be documented in #tech-for-good unless it relates to something personal and private.
+Decisions made privately must be documented in #tech-for-good unless it relates to something personal and private.
 
-Some tips
+Some tips:
 
 - Don’t try to win arguments based on your supposed superior skill or experience
   - Saying “trust me, I know this” or “a developer in this field would understand”, or “You don’t understand” attacks the other person’s ability, without actually contributing an argument with merit. Thereby you won’t convince them of anything.
