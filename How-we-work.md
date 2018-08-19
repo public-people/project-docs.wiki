@@ -62,6 +62,8 @@ Approach
   - if we truly provide value, we can get away with something that is slower or uglier than what we might strive for if we were trying to compete with something that is primarily intended for leisure or entertainment, like instagram
 - We are focusing on supporting Journalists right now, while we'd like the tool to be accessible to everyone
 - We are very careful about what new features we add - it's much better to get a basic site working and understand users' needs based on that, than to get distracted with other exciting ideas before we have anyone to test them on.
+- We do not put TODOs into code. We have a project-level Scrum Board which gives us an overview of end-to-end user stories and how their priorities relate to one another. Since we have this, TODOs just clutter code.
+- We do not leave commented out code in master branches. We can leave alternate implementation options in well-named branches so we can return to them if the approach we merge doesn't work out as we'd like. Since we have a powerful version control system, commented code just clutters the code we actually need to read.
 
 Resources
 ---------
