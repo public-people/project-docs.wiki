@@ -6,4 +6,4 @@ We believe that news should inform us of the goings on in and relevant to our co
 
 Currently, our main access to news is directly via their sites, via social media, and via search engines. Articles on their sites are organised to maximise readership. Social media is biased to our networks and what they believe is important to read at any time. Search engines try to show what's most relevant to our search.
 
-To get an unbiased, historical view of a public official in the news, the above sources are quite limited. It's time-consuming to visit a broad range of news sources
+To get an unbiased, historical view of a public official in the news, the above sources are quite limited. It's time-consuming to visit a broad range of news sources and page through their archives or search results looking for articles related to particular persons. Social media and search engines are also not suited to this, since they emphasise sensational and popular articles.
