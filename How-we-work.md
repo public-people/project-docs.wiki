@@ -2,7 +2,7 @@ We primarily rely on politeness, mutual respect, and open communication.
 
 We have extremely limited time, and we're trying something simple but important. We'd love to use your thoughts, skills and time, but we have to be really focused on getting the simple thing going.
 
-All the data and code we use is public and open. If you'd like to do something that doesn't fit under the current scope of this project, you're strongly encouraged to use our data or even fork the software and try your different take on what we're doing. We can only benefit from diverse thought and approaches. At the same time, we are going to be conservative.
+All the data and code we use is public and open. If you'd like to do something that doesn't fit under the current scope of this project, you're strongly encouraged to use our data or even fork the software and try your different take on what we're doing. We can only benefit from diverse thought and approaches. At the same time, we are going to be [conservative in tech choices and pragmatic in implementation](#approach).
 
 Methodology
 -----------
@@ -36,3 +36,13 @@ Some tips:
   - Saying “trust me, I know this” or “a developer in this field would understand”, or “You don’t understand” attacks the other person’s ability, without actually contributing an argument with merit. Thereby you won’t convince them of anything.
   - If you believe the other person doesn’t understand your argument, ask them. E.g. “I just want to make sure we’re on the same page - you understand that I’m talking about the number of times we’d have to do X if we take this approach? I believe this is going to result in an experience like Y when the user does Z. Do you agree?”
   - The onus is on you to ensure someone understands you. If you suspect they don’t understand, it’s wise to ask them questions to see what they do and don’t understand before throwing unguided assertions at them that might not relate to their mental model of the problem.
+
+Approach
+--------
+
+- We are conservative in tech choices
+  - we prefer staying a minor version or two behind bleeding edge (See Semantic Versioning)
+  - we think two or three times about bring in another piece of technology
+  - we try our hardest not to invent things here. People with more time have probably solved everything we need. Invention is risky and we need to manage our risks
+- We are pragmatic in implementation
+  - if we truly provide value, we can get away with something that is slower or uglier than what we might strive for if we were trying to compete with something that is primarily intended for leisure or entertainment, like instagram
